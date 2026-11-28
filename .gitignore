@@ -1,0 +1,9 @@
+# Release signing keys and secrets
+*.jks
+*.keystore
+keystore.properties
+local.properties
+# Gradle/build outputs
+.gradle/
+build/
+app/build/
